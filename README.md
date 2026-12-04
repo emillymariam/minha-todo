@@ -1,16 +1,49 @@
-# React + Vite
+# Minha Lista de Tarefas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação web desenvolvida com React e Vite, integrada ao Back4App, para cadastrar, visualizar e excluir tarefas.
 
-Currently, two official plugins are available:
+## Tecnologias utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React
+- JavaScript
+- Vite
+- Back4App (API REST)
 
-## React Compiler
+## Como executar o projeto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/emillymariam/minha-todo.git
+   ```
 
-## Expanding the ESLint configuration
+2. Entre na pasta:
+   ```bash
+   cd minha-todo
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. Instale as dependências:
+   ```bash
+   npm install
+   ```
+
+4. Crie um arquivo `.env` na raiz do projeto com as credenciais do Back4App:
+   ```env
+   VITE_APP_ID=seu_application_id
+   VITE_REST_KEY=sua_rest_api_key
+   ```
+
+5. Inicie a aplicação:
+   ```bash
+   npm run dev
+   ```
+
+## Funcionalidades
+
+- Listar tarefas cadastradas.
+- Adicionar novas tarefas.
+- Excluir tarefas.
+- Armazenar os dados no Back4App.
+
+## Site publicado
+
+Link: 
