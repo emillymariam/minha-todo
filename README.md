@@ -46,4 +46,4 @@ Aplicação web desenvolvida com React e Vite, integrada ao Back4App, para cadas
 
 ## Site publicado
 
-Link: 
+Link: https://minha-todo-emilly.vercel.app/
